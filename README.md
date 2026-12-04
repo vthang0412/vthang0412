@@ -22,7 +22,6 @@ Không ngừng trau dồi kiến thức, nâng cao tư duy lập trình và hư�
 ### Liên hệ
 
 - Email: dvthang0412@gmail.com
-- Phone: (+84)817391940
 - GitHub: [github.com/vthang0412](https://github.com/vthang0412)
 
 Luôn sẵn sàng học hỏi, phát triển và tham gia các dự án Backend thực tế.
